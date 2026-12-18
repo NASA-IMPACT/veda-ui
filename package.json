@@ -8,7 +8,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/NASA-IMPACT/veda-ui.git"
+    "url": "https://github.com/team-odsi/veda-ui.git"
   },
   "license": "Apache-2.0",
   "source": "./packages/veda-ui/src/index.ts",
